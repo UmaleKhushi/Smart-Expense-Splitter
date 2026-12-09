@@ -1,63 +1,8 @@
-# Smart-Expense-Splitter
-# Smart Expense Splitter 💰
-
-## 📌 Project Overview
-
-Smart Expense Splitter is a MySQL-based database management project designed to manage and track shared expenses among friends or group members.
-
-It helps users record expenses, track who paid, divide expenses among members, calculate individual shares, and manage settlements.
-
-The project demonstrates how SQL can be used to solve real-world expense-sharing problems using relational database concepts.
-
-## 🎯 Features
-
-- Add and manage users.
-- Create expense-sharing groups.
-- Add members to groups.
-- Record shared expenses.
-- Track who paid for each expense.
-- Divide expenses among group members.
-- Calculate individual expense shares.
-- Record settlements and repayments.
-- Calculate net balances.
-- Generate group expense summaries.
-- Retrieve records using SQL queries.
-
-## 🛠️ Technologies Used
-
-- MySQL 8+
-- MySQL Workbench
-- SQL
-
-## 🗄️ Database Schema
-
-Database Name: `SmartExpenseSplitter`
-
-The project contains the following tables:
-
-| Table Name | Description |
-|---|---|
-| users | Stores user details |
-| expense_groups | Stores group information |
-| group_members | Manages group membership |
-| expenses | Stores expense details |
-| expense_shares | Stores individual expense shares |
-| settlements | Records payments and repayments |
-
-### Database Relationships
-
-- One user can create multiple groups.
-- Users can participate in multiple groups.
-- One group can contain multiple expenses.
-- Each expense is paid by one user.
-- Each expense can have multiple individual shares.
-- Settlements record transfers between group members.
-
 ## 💡 Sample Project Scenario
 
-The project uses a sample group called **Goa Weekend**.
+The project uses a sample expense-sharing group called **Goa Weekend**, consisting of five members.
 
-Group members:
+### Group Members
 
 1. Aarav Sharma
 2. Priya Patel
@@ -65,62 +10,46 @@ Group members:
 4. Neha Kulkarni
 5. Khushi Umale
 
-Sample expenses:
+### Sample Expense Records
 
-| Expense | Paid By | Amount |
-|---|---|---:|
-| Villa Booking | Aarav Sharma | ₹4,000 |
-| Food and Groceries | Priya Patel | ₹1,200 |
-| Taxi and Local Travel | Rohan Mehta | ₹800 |
-| Dinner at Restaurant | Khushi Umale | ₹1,500 |
-| Movie Tickets | Neha Kulkarni | ₹1,000 |
-| Shopping | Aarav Sharma | ₹2,000 |
-| Breakfast | Priya Patel | ₹750 |
-| Beach Activities | Rohan Mehta | ₹1,250 |
+The database contains the following 13 expense records:
 
-**Total Sample Expenses: ₹12,500**
+| ID | Expense | Paid By | Amount | Date |
+|---:|---|---|---:|---|
+| 1 | Villa Booking | Aarav Sharma | ₹4,000 | 05-Mar-2026 |
+| 2 | Food and Groceries | Priya Patel | ₹1,200 | 08-Mar-2026 |
+| 3 | Taxi and Local Travel | Rohan Mehta | ₹800 | 12-Mar-2026 |
+| 4 | Dinner at Restaurant | Khushi Umale | ₹1,500 | 15-Mar-2026 |
+| 5 | Movie Tickets | Neha Kulkarni | ₹1,000 | 18-Mar-2026 |
+| 6 | Shopping | Aarav Sharma | ₹2,000 | 22-Mar-2026 |
+| 7 | Breakfast | Priya Patel | ₹750 | 25-Mar-2026 |
+| 8 | Beach Activities | Rohan Mehta | ₹1,250 | 28-Mar-2026 |
+| 9 | Dinner at Restaurant | Khushi Umale | ₹1,500 | 02-Apr-2026 |
+| 10 | Movie Tickets | Neha Kulkarni | ₹1,000 | 05-Apr-2026 |
+| 11 | Shopping | Aarav Sharma | ₹2,000 | 10-Apr-2026 |
+| 12 | Breakfast | Priya Patel | ₹750 | 15-Apr-2026 |
+| 13 | Beach Activities | Rohan Mehta | ₹1,250 | 20-Apr-2026 |
 
-The original three expenses are shared among the original four members. The five additional expenses are shared equally among all five members.
+### Project Summary
 
-## 📊 SQL Concepts Demonstrated
+- **Group Name:** Goa Weekend
+- **Total Members:** 5
+- **Total Expense Records:** 13
+- **Total Recorded Expenses:** ₹19,000
+- **Expense Period:** March 2026 – April 2026
+- **Database:** SmartExpenseSplitter
 
-This project demonstrates the following SQL concepts:
+The project stores expense information, tracks payments made by group members, and maintains individual expense shares.
 
-- CREATE DATABASE and CREATE TABLE
-- Primary Keys and Foreign Keys
-- UNIQUE and CHECK constraints
-- INSERT, UPDATE and DELETE
-- SELECT, WHERE and ORDER BY
-- INNER JOIN and LEFT JOIN
-- GROUP BY and aggregate functions
-- Subqueries
-- Views
-- CASE statements
-- SUM(), COUNT(), AVG() and COALESCE()
-- Expense-sharing and balance calculations
+### Expense Management
 
-## ⚙️ Installation and Setup
+The database uses relational tables and SQL queries to:
 
-### Requirements
+- Store group members and their details.
+- Record expenses and payment information.
+- Divide expenses equally among group members.
+- Track individual contributions.
+- Generate group expense summaries.
+- Retrieve expense information using JOIN operations.
+- Calculate totals using aggregate functions.
 
-- MySQL Server 8.0 or above
-- MySQL Workbench
-
-### Steps to Run the Project
-
-1. Install and open MySQL Workbench.
-2. Connect to your local MySQL server.
-3. Open the `smart_expense_splitter.sql` file.
-4. Execute the complete SQL script using the lightning bolt button.
-5. Open `add_sample_entries.sql` and execute it once to insert additional sample entries, including Khushi Umale.
-6. Refresh the SCHEMAS panel.
-7. Expand `SmartExpenseSplitter` to view the database tables.
-8. Run SELECT queries to verify the inserted records.
-
-**Note:** Run the additional entries script only once on a fresh database setup to avoid duplicate expenses.
-
-## 📁 Project Files
-
-- `smart_expense_splitter.sql` – Creates the database, tables, sample records, views and demonstration queries.
-- `add_sample_entries.sql` – Adds additional members and sample expense records.
-- `README.md` – Project documentation.
